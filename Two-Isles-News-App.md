@@ -1,4 +1,4 @@
-## 1. Overview
+# 1. Overview
 
 ### Purpose of the App
 
@@ -18,13 +18,14 @@ This app provides users with the latest news and weather updates for Ireland and
 ![image](https://github.com/LouiseDeeth/MobileAppProject/assets/127743702/189bf880-44b2-40d9-8aee-42272dbe3fd3)  ![image](https://github.com/LouiseDeeth/MobileAppProject/assets/127743702/528bc94f-52fc-4b9e-941b-43cee69d0baf)
 
 
-## 2. User Guide
+# 2. User Guide
  
 ### How to Use the App
 
-Reading News: Choose either 'Ireland' or 'Australia' on the homepage to see the latest news or sports headlines from that area.
-Checking Weather: On the homepage, click on 'Change city' to select a city and see the weather forecast.
-Navigation: Use the menu to switch between different sections like news, sports, and weather.
+* **Homepage:** Displays current date and time at the top, Two Isles Logo, Ireland and Australian Flags, and the weather of the selected city.
+* **Reading News & Sport:** Choose either 'Ireland' or 'Australia' on the homepage to bring you to the Ireland or Australian page, where you have the option to view the latest news or sports headlines from that area. You also have the option of going back to homepage.
+* **News and Sports pages:** News or sports headlines are displayed with URL image (or if URL image is null, the logo will be displayed instead). Also have a tab bar at the bottom with options to navigate to Ireland Page, Homepage and Australia Page. 
+* **Checking Weather:** On the homepage, click on 'Change city' to bring you to the weather page where you can select a city or your location. Click 'save' and you will then view your chosen cities weather forecast on the homepage.
 
 
 ### FAQs
