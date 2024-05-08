@@ -1,4 +1,4 @@
-# 1. Overview
+## 1. Overview
 
 ### Purpose of the App
 
@@ -20,7 +20,7 @@ This app provides users with the latest news and weather updates for Ireland and
 
 
 
-# 2. User Guide
+## 2. User Guide
  
 ### How to Use the App
 
