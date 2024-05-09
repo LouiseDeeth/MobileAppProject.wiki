@@ -15,7 +15,7 @@ This app provides users with the latest news and weather updates for Ireland and
 
 ### Screenshots
 
-![image](https://github.com/LouiseDeeth/MobileAppProject/assets/127743702/9f227516-60c9-48f9-bc20-934037f69240) ![image](https://github.com/LouiseDeeth/MobileAppProject/assets/127743702/ac1106ca-6a99-4e01-b59f-3ba22cfa2d2a) 
+![image](https://github.com/LouiseDeeth/MobileAppProject/assets/127743702/9f227516-60c9-48f9-bc20-934037f69240) ![image](https://github.com/LouiseDeeth/MobileAppProject/assets/127743702/1d8864f5-9053-4c44-957d-2b89ea99a821)
 ![image](https://github.com/LouiseDeeth/MobileAppProject/assets/127743702/85d0b9e2-75f8-4f27-b8f0-c2d4a7f065c4) 
 ![image](https://github.com/LouiseDeeth/MobileAppProject/assets/127743702/153f7cf9-3869-46bd-825e-a88dcdb6fded) 
 ![image](https://github.com/LouiseDeeth/MobileAppProject/assets/127743702/1a8ab9a9-81c8-4d78-971c-6dd71adf7231)
